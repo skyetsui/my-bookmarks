@@ -39,6 +39,7 @@
 ### P
 * [PHP Live Regex](https://www.phpliveregex.com/)
 * [Postgres Explain Query Plan](https://explain.dalibo.com/)
+* [Python regex tester - pythex](https://pythex.org/)
 
 ### R
 * [RegExr](https://regexr.com/)
