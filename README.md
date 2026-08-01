@@ -11,6 +11,7 @@
 ## 🔤 Alphabetical Library
 
 ### A
+* [AWS Pricing Calculator](https://calculator.aws/#/)
 * [AWS Skill Builder](https://skillbuilder.aws/)
 
 ### B
