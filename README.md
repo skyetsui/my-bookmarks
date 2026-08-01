@@ -19,7 +19,6 @@
 ### C
 * [Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english-chinese-traditional/)
 * [Cron expression generator](https://crontab.cronhub.io/)
-* [Cron Expression Generator and Describer](https://www.freeformatter.com/cron-expression-generator-quartz.html)
 
 ### E
 * [Emoji cheat sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
