@@ -9,9 +9,9 @@ on:
   push:
     branches: [main]
 
-  # 3. Run at 20:00 UTC on Friday for long-term monitoring
+  # 3. Run at 22:00 UTC on Sunday for long-term monitoring
   schedule:
-    - cron: '0 20 * * 5' 
+    - cron: '0 22 * * 0' 
 
   # 4. Keep the manual button just in case
   workflow_dispatch: 
